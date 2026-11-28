@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="vr-bg" x1="170" y1="20" x2="1020" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#091225"/>
+      <stop offset=".5" stop-color="#0C1830"/>
+      <stop offset="1" stop-color="#121F38"/>
+    </linearGradient>
+    <linearGradient id="vr-visor" x1="420" y1="320" x2="800" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111F37"/>
+      <stop offset=".45" stop-color="#0A1425"/>
+      <stop offset="1" stop-color="#1D4ED8" stop-opacity=".3"/>
+    </linearGradient>
+    <linearGradient id="vr-edge" x1="380" y1="300" x2="840" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BAE6FD"/>
+      <stop offset=".5" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity=".15"/>
+    </linearGradient>
+    <radialGradient id="vr-core" cx="0" cy="0" r="1" gradientTransform="translate(600 448) rotate(90) scale(250 220)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8" stop-opacity=".58"/>
+      <stop offset=".6" stop-color="#2563EB" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#0A1324" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="vr-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#vr-bg)"/>
+  <ellipse cx="600" cy="440" rx="470" ry="390" fill="url(#vr-core)" opacity=".65"/>
+  <g stroke="#93C5FD" opacity=".22">
+    <circle cx="600" cy="448" r="355"/>
+    <circle cx="600" cy="448" r="296" stroke-dasharray="2 15"/>
+    <circle cx="600" cy="448" r="235"/>
+    <path d="M600 48v90M600 758v94M155 448h95M950 448h95"/>
+  </g>
+  <g stroke="#60A5FA" opacity=".35">
+    <path d="M260 448c0-187 152-338 340-338s340 151 340 338" />
+    <path d="M212 448c0-214 174-387 388-387s388 173 388 387" opacity=".35"/>
+  </g>
+  <g filter="url(#vr-blur)" opacity=".5">
+    <ellipse cx="600" cy="470" rx="220" ry="145" fill="#2563EB"/>
+  </g>
+  <g>
+    <path d="M408 334c22-25 47-37 74-37h236c27 0 52 12 74 37l126 146c34 39 29 92-12 120-40 27-99 26-140-7l-67-55c-21-17-47-26-99-26s-78 9-99 26l-67 55c-41 33-100 34-140 7-41-28-46-81-12-120l126-146Z" fill="url(#vr-visor)" stroke="url(#vr-edge)" stroke-width="1.7"/>
+    <path d="M425 344c18-17 36-25 57-25h236c21 0 39 8 57 25l117 136c21 24 16 53-7 68-22 15-55 13-79-5l-70-57c-30-24-63-35-136-35s-106 11-136 35l-70 57c-24 18-57 20-79 5-23-15-28-44-7-68l117-136Z" fill="#0B162B" fill-opacity=".55" stroke="#93C5FD" stroke-opacity=".22"/>
+    <path d="M431 400c40-20 94-33 169-33s129 13 169 33" stroke="#7DD3FC" stroke-opacity=".55"/>
+    <path d="M454 512c-26-16-30-44-6-69l69-66c23-22 49-15 49 20v41c0 29-23 53-52 53h-41c-7 0-13 5-13 11s6 11 13 11h24" stroke="#BAE6FD" stroke-opacity=".26"/>
+    <path d="M360 594c-11 4-23 3-34-4l-16-11M840 594c11 4 23 3 34-4l16-11" stroke="#93C5FD" stroke-opacity=".35"/>
+  </g>
+  <g stroke="#60A5FA" stroke-width=".8" opacity=".5">
+    <path d="m263 235 48 28m-48-28v56m48-84 48-28M937 690l-50 29m50-29v-54"/>
+    <circle cx="911" cy="239" r="52" stroke-dasharray="2 8" opacity=".45"/>
+    <circle cx="911" cy="239" r="3" fill="#7DD3FC" stroke="none"/>
+  </g>
+  <g fill="#BAE6FD" opacity=".7">
+    <circle cx="201" cy="540" r="1.8"/><circle cx="1009" cy="464" r="2.1"/><circle cx="742" cy="146" r="1.3"/><circle cx="332" cy="700" r="1.4"/>
+  </g>
+  <g font-family="monospace" fill="#93C5FD" opacity=".55" font-size="12" letter-spacing="3">
+    <text x="84" y="108">IMMERSION / FIELD 03</text>
+    <text x="890" y="814">PRESENCE, REIMAGINED</text>
+  </g>
+</svg>

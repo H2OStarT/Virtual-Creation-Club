@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-zh="V-Lab 虚拟创制社 — 让创意，突破现实边界。" data-en="V-Lab Virtual Creation Club — Create Beyond Limits.">V-Lab 虚拟创制社 — 让创意，突破现实边界。</title>
+  <meta name="description" content="V-Lab 虚拟创制社是一个以数字技术为基础、以创意实践为核心的校园科技创作社团，探索数字动画、虚拟建造、VR 体验与创客制造。" data-zh="V-Lab 虚拟创制社是一个以数字技术为基础、以创意实践为核心的校园科技创作社团，探索数字动画、虚拟建造、VR 体验与创客制造。" data-en="V-Lab is a student technology and creative-practice club exploring digital animation, virtual architecture, VR experience and maker technology.">
+  <meta name="theme-color" content="#080f20">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="V-Lab Virtual Creation Club">
+  <meta property="og:title" content="V-Lab 虚拟创制社 — 让创意，突破现实边界。" data-zh="V-Lab 虚拟创制社 — 让创意，突破现实边界。" data-en="V-Lab Virtual Creation Club — Create Beyond Limits.">
+  <meta property="og:description" content="探索数字世界，实践数字创意，创造无限可能。" data-zh="探索数字世界，实践数字创意，创造无限可能。" data-en="Explore virtual worlds, experiment with digital creativity, and bring ideas to life.">
+  <meta property="og:image" content="assets/images/og-cover.svg">
+  <meta property="og:locale" content="zh_CN" data-zh-content="zh_CN" data-en-content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>
+    document.documentElement.classList.add("js");
+    window.setTimeout(function () {
+      if (!document.documentElement.classList.contains("animations-ready")) {
+        document.documentElement.classList.add("animations-fallback");
+      }
+    }, 2200);
+  </script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-zh="跳至主要内容" data-en="Skip to main content">跳至主要内容</a>
+
+  <header class="site-header" data-header>
+    <div class="shell header__inner">
+      <a class="brand" href="index.html" aria-label="V-Lab 首页" data-zh-aria-label="V-Lab 首页" data-en-aria-label="V-Lab home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 16 16" fill="none"><path d="M2.4 3.1 8 13.1 13.6 3.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.2" cy="3.2" r="1.25" fill="#38bdf8"/></svg>
+        </span>
+        <span class="brand__word">
+          <span class="brand__name">V-LAB</span>
+          <span class="brand__sub" data-zh="虚拟创制社" data-en="Virtual Creation Club">虚拟创制社</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="主导航" data-zh-aria-label="主导航" data-en-aria-label="Primary navigation">
+        <a class="nav-link" href="index.html" aria-current="page" data-zh="首页" data-en="Home">首页</a>
+        <a class="nav-link" href="about.html" data-zh="关于" data-en="About">关于</a>
+        <a class="nav-link" href="fields.html" data-zh="创作领域" data-en="Fields">创作领域</a>
+        <a class="nav-link" href="projects.html" data-zh="作品" data-en="Projects">作品</a>
+        <a class="nav-link" href="activities.html" data-zh="活动" data-en="Activities">活动</a>
+        <a class="nav-link" href="join.html" data-zh="加入我们" data-en="Join Us">加入我们</a>
+        <div class="mobile-menu__footer">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>VIRTUAL CREATION CLUB</p>
+          <a class="text-link text-link--underline" href="join.html" data-zh="加入 V-Lab" data-en="Join V-Lab">加入 V-Lab</a>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang-switch" role="group" aria-label="语言选择" data-zh-aria-label="语言选择" data-en-aria-label="Language selection">
+          <button class="lang-switch__btn" type="button" data-set-lang="zh" aria-pressed="true" aria-label="切换到中文" data-zh-aria-label="切换到中文" data-en-aria-label="Switch to Chinese">中</button>
+          <button class="lang-switch__btn" type="button" data-set-lang="en" aria-pressed="false" aria-label="切换到英文" data-zh-aria-label="切换到英文" data-en-aria-label="Switch to English">EN</button>
+        </div>
+        <a class="header__cta" href="join.html">
+          <span data-zh="加入我们" data-en="Join Us">加入我们</span>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 12.5 12.5 3.5M5.2 3.5h7.3v7.3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="打开菜单" data-zh-aria-label="打开菜单" data-en-aria-label="Open menu">
+          <span class="menu-toggle__lines" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+    <p class="sr-only" data-lang-status aria-live="polite"></p>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__grid"></div>
+        <div class="hero__ambient"></div>
+        <div class="hero__art" data-parallax="0.035">
+          <img src="assets/images/hero-monument.svg" alt="" width="1200" height="1200" fetchpriority="high">
+        </div>
+        <div class="hero__scrim"></div>
+      </div>
+
+      <div class="shell hero__content">
+        <p class="eyebrow hero__eyebrow" data-hero-anim style="--i:0">
+          <span class="eyebrow__dot"></span>
+          <span data-zh="虚拟创制社 · 校园数字创作" data-en="Virtual Creation Club · Digital Practice">虚拟创制社 · 校园数字创作</span>
+        </p>
+        <h1 class="hero__title" id="hero-title" data-hero-anim style="--i:1">
+          <span class="hero__line">CREATE</span>
+          <span class="hero__line">BEYOND</span>
+          <span class="hero__line hero__line--accent">LIMITS.</span>
+        </h1>
+        <div class="hero__lower">
+          <div data-hero-anim style="--i:2">
+            <p class="hero__cn" data-zh="让创意，突破现实边界。" data-en="Where ideas break the edge of reality.">让创意，突破现实边界。</p>
+            <p class="hero__desc" data-zh="探索虚拟世界，实践数字创意，创造无限可能。" data-en="Explore virtual worlds, experiment with digital creativity, and bring ideas to life.">探索虚拟世界，实践数字创意，创造无限可能。</p>
+          </div>
+          <div class="hero__actions" data-hero-anim style="--i:3">
+            <a class="btn btn--primary" href="about.html">
+              <span data-zh="探索我们的社团" data-en="Discover V-Lab">探索我们的社团</span>
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="projects.html" data-zh="浏览作品" data-en="Explore Projects">浏览作品</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="shell hero__footer">
+        <a class="scroll-cue" href="#statement" data-scroll-cue>
+          <span class="scroll-cue__line" aria-hidden="true"></span>
+          <span data-zh="向下探索" data-en="Scroll to explore">向下探索</span>
+        </a>
+        <p class="hero__coords">V-LAB / VIRTUAL CREATION CLUB<br>DIGITAL PRACTICE · OPEN STUDIO</p>
+      </div>
+    </section>
+
+    <section class="section statement" id="statement" aria-labelledby="statement-title">
+      <div class="shell">
+        <div class="statement__meta reveal">
+          <p class="eyebrow"><span class="eyebrow__dot"></span><span data-zh="关于 V-LAB" data-en="About V-Lab">关于 V-LAB</span></p>
+          <span class="statement__index">01 / ORIGIN</span>
+        </div>
+        <div class="statement__grid">
+          <h2 class="statement__title reveal" id="statement-title"><span data-zh="让每一个想法，" data-en="Every idea deserves">让每一个想法，</span><br><span data-zh="都有机会成为现实。" data-en="a path into reality.">都有机会成为现实。</span></h2>
+          <div class="statement__copy reveal" data-reveal-delay="120">
+            <p class="statement__lead" data-zh="IDEAS INTO REALITY." data-en="IDEAS INTO REALITY.">IDEAS INTO REALITY.</p>
+            <p class="statement__body" data-zh="V-Lab 虚拟创制社致力于探索数字世界与现实创造之间的联系。我们鼓励成员发挥想象力，学习数字工具，尝试不同的技术与创作方式，将创意转化为真正的作品。" data-en="V-Lab explores the connection between virtual worlds and real-world making. We encourage members to use their imagination, learn digital tools and try different ways of creating — turning ideas into work that exists.">V-Lab 虚拟创制社致力于探索数字世界与现实创造之间的联系。我们鼓励成员发挥想象力，学习数字工具，尝试不同的技术与创作方式，将创意转化为真正的作品。</p>
+            <div class="statement__link">
+              <a class="text-link text-link--underline" href="about.html">
+                <span data-zh="了解我们如何思考" data-en="How we think">了解我们如何思考</span>
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 12.5 12.5 3.5M5.2 3.5h7.3v7.3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="statement__watermark" aria-hidden="true">V</p>
+    </section>
+
+    <section class="section fields-home" aria-labelledby="fields-title">
+      <div class="shell">
+        <div class="fields-home__head">
+          <div class="reveal">
+            <p class="eyebrow"><span class="eyebrow__dot"></span><span data-zh="创作领域" data-en="Fields of Practice">创作领域</span></p>
+            <h2 class="section-title" id="fields-title"><span data-zh="四个方向，" data-en="Four fields.">四个方向，</span><br><span data-zh="一种创造方式。" data-en="One way of making.">一种创造方式。</span></h2>
+          </div>
+          <div class="fields-home__intro reveal">
+            <p data-zh="从屏幕里的世界到手中的实物，我们把数字技术当作表达的工具，而不是目的。" data-en="From worlds on screen to objects in hand, we treat digital technology as a tool for expression — not an end in itself.">从屏幕里的世界到手中的实物，我们把数字技术当作表达的工具，而不是目的。</p>
+            <a class="text-link text-link--underline" href="fields.html">
+              <span data-zh="查看全部创作领域" data-en="Explore all fields">查看全部创作领域</span>
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 12.5 12.5 3.5M5.2 3.5h7.3v7.3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="field-stories">
+          <article class="field-story">
+            <a class="field-story__media" href="fields.html#animation" aria-label="了解数字动画" data-zh-aria-label="了解数字动画" data-en-aria-label="Learn about digital animation">
+              <img src="assets/images/field-animation.svg" alt="数字动画领域视觉：分层时间轴与动态画面" data-zh-alt="数字动画领域视觉：分层时间轴与动态画面" data-en-alt="Digital animation visual: layered timeline and moving frames" width="1200" height="900" loading="lazy">
+              <span class="visual-tag" data-zh="领域 01" data-en="Field 01">领域 01</span>
+              <span class="field-story__index">01</span>
+            </a>
+            <div class="field-story__body reveal">
+              <p class="field-story__meta"><span>01</span><span class="field-story__meta-line"></span><span data-zh="数字影像" data-en="Digital Image">数字影像</span></p>
+              <h3 class="field-story__title">Digital Animation<span data-zh="数字动画" data-en="Digital Animation">数字动画</span></h3>
+              <p class="field-story__desc" data-zh="用帧与时间讲故事。从 Minecraft 动画到数字影像，学习构图、节奏与动态视觉表达。" data-en="Telling stories with frames and time. From Minecraft animation to digital film, members study composition, rhythm and motion.">用帧与时间讲故事。从 Minecraft 动画到数字影像，学习构图、节奏与动态视觉表达。</p>
+              <ul class="tag-list">
+                <li>Minecraft</li><li>Animation</li><li>Editing</li>
+              </ul>
+              <a class="text-link text-link--underline field-story__link" href="fields.html#animation">
+                <span data-zh="了解更多" data-en="Learn more">了解更多</span>
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 12.5 12.5 3.5M5.2 3.5h7.3v7.3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="field-story field-story--reverse">
+            <a class="field-story__media" href="fields.html#architecture" aria-label="了解虚拟建造" data-zh-aria-label="了解虚拟建造" data-en-aria-label="Learn about virtual architecture">
+              <img src="assets/images/field-architecture.svg" alt="虚拟建造领域视觉：具有纵深感的建筑结构" data-zh-alt="虚拟建造领域视觉：具有纵深感的建筑结构" data-en-alt="Virtual architecture visual: a deep spatial structure" width="1200" height="900" loading="lazy">
+              <span class="visual-tag" data-zh="领域 02" data-en="Field 02">领域 02</span>
+              <span class="field-story__index">02</span>
+            </a>
+            <div class="field-story__body reveal">
+              <p class="field-story__meta"><span>02</span><span class="field-story__meta-line"></span><span data-zh="空间设计" data-en="Spatial Design">空间设计</span></p>
+              <h3 class="field-story__title">Virtual Architecture<span data-zh="虚拟建造" data-en="Virtual Architecture">虚拟建造</span></h3>
+              <p class="field-story__desc" data-zh="在方块与体量之间构建空间。以 Minecraft 建筑为起点，理解尺度、结构与数字世界的空间叙事。" data-en="Building space block by block. Starting with Minecraft architecture, members explore scale, structure and spatial storytelling.">在方块与体量之间构建空间。以 Minecraft 建筑为起点，理解尺度、结构与数字世界的空间叙事。</p>
+              <ul class="tag-list">
+                <li>Minecraft</li><li>Worldbuilding</li><li>Space</li>
+              </ul>
+              <a class="text-link text-link--underline field-story__link" href="fields.html#architecture">
+                <span data-zh="了解更多" data-en="Learn more">了解更多</span>
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 12.5 12.5 3.5M5.2 3.5h7.3v7.3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="field-story field-story--immersive">
+            <a class="field-story__media" href="fields.html#vr" aria-label="了解 VR 探索" data-zh-aria-label="了解 VR 探索" data-en-aria-label="Learn about VR experience">
+              <img src="assets/images/field-vr.svg" alt="VR 探索领域视觉：沉浸式空间与交互界面" data-zh-alt="VR 探索领域视觉：沉浸式空间与交互界面" data-en-alt="VR experience visual: an immersive space and its interface" width="1200" height="900" loading="lazy">
+              <span class="visual-tag" data-zh="领域 03" data-en="Field 03">领域 03</span>
+              <span class="field-story__index">03</span>
+            </a>
+            <div class="field-story__body reveal">
+              <p class="field-story__meta"><span>03</span><span class="field-story__meta-line"></span><span data-zh="沉浸交互" data-en="Immersive Interaction">沉浸交互</span></p>
+              <h3 class="field-story__title">VR Experience<span data-zh="VR 探索" data-en="VR Experience">VR 探索</span></h3>
+              <p class="field-story__desc" data-zh="让观看者走进画面。探索虚拟现实中的空间感、交互方式与沉浸式叙事，把数字体验变成可以被身体感知的场景。" data-en="Letting the audience step inside the frame. We explore spatial presence, interaction and immersive narrative in virtual reality.">让观看者走进画面。探索虚拟现实中的空间感、交互方式与沉浸式叙事，把数字体验变成可以被身体感知的场景。</p>
+              <ul class="tag-list">
+                <li>VR</li><li>Interaction</li><li>Immersion</li>
+              </ul>
+              <a class="text-link text-link--underline field-story__link" href="fields.html#vr">
+                <span data-zh="了解更多" data-en="Learn more">了解更多</span>
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 12.5 12.5 3.5M5.2 3.5h7.3v7.3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="field-story field-story--tall">
+            <a class="field-story__media" href="fields.html#maker" aria-label="了解创客制造" data-zh-aria-label="了解创客制造" data-en-aria-label="Learn about maker technology">
+              <img src="assets/images/field-maker.svg" alt="创客制造领域视觉：激光雕刻与数字制造" data-zh-alt="创客制造领域视觉：激光雕刻与数字制造" data-en-alt="Maker technology visual: laser engraving and digital fabrication" width="1200" height="900" loading="lazy">
+              <span class="visual-tag" data-zh="领域 04" data-en="Field 04">领域 04</span>
+              <span class="field-story__index">04</span>
+            </a>
+            <div class="field-story__body reveal">
+              <p class="field-story__meta"><span>04</span><span class="field-story__meta-line"></span><span data-zh="实体创作" data-en="Physical Making">实体创作</span></p>
+              <h3 class="field-story__title">Maker Technology<span data-zh="创客制造" data-en="Maker Technology">创客制造</span></h3>
+              <p class="field-story__desc" data-zh="把屏幕里的设计带到现实。接触激光雕刻、数字制造与材料实验，让虚拟创意拥有真实的重量与质感。" data-en="Bringing screen-based ideas into the physical world through laser engraving, digital fabrication and material experiments.">把屏幕里的设计带到现实。接触激光雕刻、数字制造与材料实验，让虚拟创意拥有真实的重量与质感。</p>
+              <ul class="tag-list">
+                <li>Laser Cut</li><li>Fabrication</li><li>Material</li>
+              </ul>
+              <a class="text-link text-link--underline field-story__link" href="fields.html#maker">
+                <span data-zh="了解更多" data-en="Learn more">了解更多</span>
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 12.5 12.5 3.5M5.2 3.5h7.3v7.3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section featured" aria-labelledby="featured-title">
+      <div class="shell">
+        <div class="featured__head">
+          <div class="featured__head-left reveal">
+            <p class="eyebrow"><span class="eyebrow__dot"></span><span data-zh="精选作品" data-en="Selected Work">精选作品</span></p>
+            <h2 class="section-title" id="featured-title">OUR CREATIONS.</h2>
+          </div>
+          <p class="featured__note reveal"><strong data-zh="示例内容：" data-en="Sample content:">示例内容：</strong><span data-zh="以下画面为统一风格的占位视觉，用于展示作品版式，不代表社团已完成的真实项目。真实作品将在整理后更新。" data-en="the images below are placeholder visuals used to demonstrate the gallery layout. They are not completed club projects. Real work will replace them.">以下画面为统一风格的占位视觉，用于展示作品版式，不代表社团已完成的真实项目。真实作品将在整理后更新。</span></p>
+        </div>
+
+        <div class="home-gallery">
+          <a class="project-tile reveal" href="projects.html">
+            <span class="project-tile__media">
+              <img src="assets/images/project-skyline.svg" alt="示例作品封面：漂浮天际线" data-zh-alt="示例作品封面：漂浮天际线" data-en-alt="Sample project cover: Floating Skyline" width="1200" height="900" loading="lazy">
+              <span class="project-tile__badge visual-tag" data-zh="示例" data-en="Sample">示例</span>
+              <span class="project-tile__arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3.5 12.5 12.5 3.5M5.2 3.5h7.3v7.3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </span>
+            <span class="project-tile__caption">
+              <span class="project-tile__title" data-zh="漂浮天际线" data-en="Floating Skyline">漂浮天际线</span>
+              <span class="project-tile__category" data-zh="虚拟建造" data-en="Virtual Architecture">虚拟建造</span>
+            </span>
+          </a>
+
+          <a class="project-tile reveal" href="projects.html">
+            <span class="project-tile__media">
+              <img src="assets/images/project-motion.svg" alt="示例作品封面：运动研究 01" data-zh-alt="示例作品封面：运动研究 01" data-en-alt="Sample project cover: Motion Study 01" width="1200" height="900" loading="lazy">
+              <span class="project-tile__badge visual-tag" data-zh="示例" data-en="Sample">示例</span>
+              <span class="project-tile__arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3.5 12.5 12.5 3.5M5.2 3.5h7.3v7.3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </span>
+            <span class="project-tile__caption">
+              <span class="project-tile__title" data-zh="运动研究 01" data-en="Motion Study 01">运动研究 01</span>
+              <span class="project-tile__category" data-zh="数字动画" data-en="Digital Animation">数字动画</span>
+            </span>
+          </a>
+
+          <a class="project-tile reveal" href="projects.html">
+            <span class="project-tile__media">
+              <img src="assets/images/project-threshold.svg" alt="示例作品封面：阈限空间" data-zh-alt="示例作品封面：阈限空间" data-en-alt="Sample project cover: Threshold Space" width="1200" height="900" loading="lazy">
+              <span class="project-tile__badge visual-tag" data-zh="示例" data-en="Sample">示例</span>
+              <span class="project-tile__arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3.5 12.5 12.5 3.5M5.2 3.5h7.3v7.3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </span>
+            <span class="project-tile__caption">
+              <span class="project-tile__title" data-zh="阈限空间" data-en="Threshold Space">阈限空间</span>
+              <span class="project-tile__category" data-zh="VR 探索" data-en="VR Experience">VR 探索</span>
+            </span>
+          </a>
+        </div>
+
+        <div class="featured__footer reveal">
+          <a class="btn btn--ghost" href="projects.html">
+            <span data-zh="浏览全部作品" data-en="View all projects">浏览全部作品</span>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper principles" aria-labelledby="principles-title">
+      <div class="shell">
+        <div class="principles__head">
+          <div class="reveal">
+            <p class="eyebrow"><span class="eyebrow__dot"></span><span data-zh="社团理念" data-en="Principles">社团理念</span></p>
+            <h2 class="section-title" id="principles-title" data-zh="我们如何一起创造。" data-en="How we make, together.">我们如何一起创造。</h2>
+          </div>
+          <p class="principles__intro reveal" data-zh="技术会变化，工具会更新，但有些做事的方式值得一直保留。" data-en="Tools change and technology moves on. Some ways of working are worth keeping.">技术会变化，工具会更新，但有些做事的方式值得一直保留。</p>
+        </div>
+
+        <div class="principles__list">
+          <div class="principle reveal">
+            <span class="principle__num">01</span>
+            <h3 class="principle__name"><span class="principle__name-text" data-zh="勇于探索" data-en="Explore">勇于探索</span><span>EXPLORE</span></h3>
+            <p class="principle__desc" data-zh="从好奇心出发，接触不熟悉的技术与表达方式，在尝试中找到自己的方向。" data-en="Start with curiosity. Try unfamiliar tools and forms of expression, and find a direction through experimentation.">从好奇心出发，接触不熟悉的技术与表达方式，在尝试中找到自己的方向。</p>
+            <span class="principle__mark" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3.5 12.5 12.5 3.5M5.2 3.5h7.3v7.3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+          <div class="principle reveal">
+            <span class="principle__num">02</span>
+            <h3 class="principle__name"><span class="principle__name-text" data-zh="自由创造" data-en="Create">自由创造</span><span>CREATE</span></h3>
+            <p class="principle__desc" data-zh="尊重每个人的审美与想法，鼓励用作品表达自己，而不是只完成标准答案。" data-en="Respect every member’s taste and point of view. We make work that expresses something, not just answers a brief.">尊重每个人的审美与想法，鼓励用作品表达自己，而不是只完成标准答案。</p>
+            <span class="principle__mark" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3.5 12.5 12.5 3.5M5.2 3.5h7.3v7.3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+          <div class="principle reveal">
+            <span class="principle__num">03</span>
+            <h3 class="principle__name"><span class="principle__name-text" data-zh="持续创新" data-en="Innovate">持续创新</span><span>INNOVATE</span></h3>
+            <p class="principle__desc" data-zh="不满足于复制已有形式，在技术、方法与叙事上不断寻找新的可能。" data-en="We move beyond copying existing formats, looking for new possibilities in technology, method and narrative.">不满足于复制已有形式，在技术、方法与叙事上不断寻找新的可能。</p>
+            <span class="principle__mark" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3.5 12.5 12.5 3.5M5.2 3.5h7.3v7.3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+          <div class="principle reveal">
+            <span class="principle__num">04</span>
+            <h3 class="principle__name"><span class="principle__name-text" data-zh="协作成长" data-en="Collaborate">协作成长</span><span>COLLABORATE</span></h3>
+            <p class="principle__desc" data-zh="分享过程、交换技能、共同解决问题。好的作品往往来自不同视角的相遇。" data-en="Share the process, exchange skills and solve problems together. Good work often comes from different perspectives meeting.">分享过程、交换技能、共同解决问题。好的作品往往来自不同视角的相遇。</p>
+            <span class="principle__mark" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3.5 12.5 12.5 3.5M5.2 3.5h7.3v7.3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="join-cta" aria-labelledby="join-title">
+      <div class="join-cta__bg" aria-hidden="true"></div>
+      <div class="join-cta__ring" aria-hidden="true"></div>
+      <div class="shell join-cta__content">
+        <p class="eyebrow reveal"><span class="eyebrow__dot"></span><span data-zh="加入 V-LAB" data-en="Join V-Lab">加入 V-LAB</span></p>
+        <h2 class="join-cta__title reveal" id="join-title"><span data-zh="你的下一个创意，" data-en="Your next idea">你的下一个创意，</span><br><span data-zh="或许就从这里开始。" data-en="could start right here.">或许就从这里开始。</span></h2>
+        <p class="join-cta__cn reveal" data-zh="READY TO CREATE SOMETHING AMAZING?" data-en="READY TO CREATE SOMETHING AMAZING?">READY TO CREATE SOMETHING AMAZING?</p>
+        <div class="join-cta__actions reveal">
+          <a class="btn btn--primary btn--large" href="join.html">
+            <span data-zh="加入我们" data-en="JOIN V-LAB">加入我们</span>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost btn--large" href="activities.html" data-zh="了解社团活动" data-en="See our activities">了解社团活动</a>
+        </div>
+        <p class="join-cta__foot" data-zh="不同基础 · 不同兴趣 · 同一个创造空间" data-en="Different levels · Different interests · One creative space">不同基础 · 不同兴趣 · 同一个创造空间</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html" aria-label="V-Lab 首页" data-zh-aria-label="V-Lab 首页" data-en-aria-label="V-Lab home">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none"><path d="M2.4 3.1 8 13.1 13.6 3.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.2" cy="3.2" r="1.25" fill="#38bdf8"/></svg>
+            </span>
+            <span class="brand__word">
+              <span class="brand__name">V-LAB</span>
+              <span class="brand__sub" data-zh="虚拟创制社" data-en="Virtual Creation Club">虚拟创制社</span>
+            </span>
+          </a>
+          <p class="footer__tagline">CREATE BEYOND LIMITS.</p>
+          <p class="footer__desc" data-zh="V-Lab 虚拟创制社，一个以数字技术为基础、以创意实践为核心的校园科技创作社团。" data-en="V-Lab is a student technology and creative-practice club built around digital making.">V-Lab 虚拟创制社，一个以数字技术为基础、以创意实践为核心的校园科技创作社团。</p>
+        </div>
+
+        <div>
+          <h2 class="footer__heading" data-zh="探索" data-en="Explore">探索</h2>
+          <nav class="footer__links" aria-label="页脚导航" data-zh-aria-label="页脚导航" data-en-aria-label="Footer navigation">
+            <a href="index.html" data-zh="首页" data-en="Home">首页</a>
+            <a href="about.html" data-zh="关于我们" data-en="About">关于我们</a>
+            <a href="fields.html" data-zh="创作领域" data-en="Fields">创作领域</a>
+          </nav>
+        </div>
+
+        <div>
+          <h2 class="footer__heading" data-zh="参与" data-en="Take Part">参与</h2>
+          <nav class="footer__links" aria-label="参与链接" data-zh-aria-label="参与链接" data-en-aria-label="Participation links">
+            <a href="projects.html" data-zh="作品展示" data-en="Projects">作品展示</a>
+            <a href="activities.html" data-zh="社团活动" data-en="Activities">社团活动</a>
+            <a href="join.html" data-zh="加入我们" data-en="Join Us">加入我们</a>
+          </nav>
+        </div>
+
+        <div>
+          <h2 class="footer__heading" data-zh="联系" data-en="Contact">联系</h2>
+          <div class="footer__contact-list" data-footer-contacts></div>
+          <h2 class="footer__heading" style="margin-top: 1.8rem" data-zh="社交媒体" data-en="Social">社交媒体</h2>
+          <div class="footer__links" data-footer-socials></div>
+        </div>
+      </div>
+
+      <p class="footer__wordmark" aria-hidden="true">V-LAB</p>
+
+      <div class="footer__bottom">
+        <p>© <span data-current-year>2026</span> V-LAB · <span data-zh="虚拟创制社" data-en="Virtual Creation Club">虚拟创制社</span></p>
+        <p data-zh="保持好奇，持续创造。" data-en="Stay curious. Keep creating.">保持好奇，持续创造。</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

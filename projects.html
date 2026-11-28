@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-zh="作品展示 — V-Lab 虚拟创制社" data-en="Projects — V-Lab Virtual Creation Club">作品展示 — V-Lab 虚拟创制社</title>
+  <meta name="description" content="浏览 V-Lab 的创作与视觉实验。当前展示为明确标记的示例版式内容。" data-zh="浏览 V-Lab 的创作与视觉实验。当前展示为明确标记的示例版式内容。" data-en="Browse creative and visual experiments from V-Lab. Current entries are clearly marked layout samples.">
+  <meta name="theme-color" content="#080f20">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="V-Lab Virtual Creation Club">
+  <meta property="og:title" content="作品展示 — V-Lab 虚拟创制社" data-zh="作品展示 — V-Lab 虚拟创制社" data-en="Projects — V-Lab Virtual Creation Club">
+  <meta property="og:description" content="数字动画、虚拟建造、VR 体验与创客制造的创作现场。" data-zh="数字动画、虚拟建造、VR 体验与创客制造的创作现场。" data-en="Work in progress across animation, architecture, VR and making.">
+  <meta property="og:image" content="assets/images/og-cover.svg">
+  <meta property="og:locale" content="zh_CN" data-zh-content="zh_CN" data-en-content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>
+    document.documentElement.classList.add("js");
+    window.setTimeout(function () {
+      if (!document.documentElement.classList.contains("animations-ready")) {
+        document.documentElement.classList.add("animations-fallback");
+      }
+    }, 2200);
+  </script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-zh="跳至主要内容" data-en="Skip to main content">跳至主要内容</a>
+
+  <header class="site-header" data-header>
+    <div class="shell header__inner">
+      <a class="brand" href="index.html" aria-label="V-Lab 首页" data-zh-aria-label="V-Lab 首页" data-en-aria-label="V-Lab home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 16 16" fill="none"><path d="M2.4 3.1 8 13.1 13.6 3.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.2" cy="3.2" r="1.25" fill="#38bdf8"/></svg>
+        </span>
+        <span class="brand__word"><span class="brand__name">V-LAB</span><span class="brand__sub" data-zh="虚拟创制社" data-en="Virtual Creation Club">虚拟创制社</span></span>
+      </a>
+      <nav class="primary-nav" id="primary-nav" aria-label="主导航" data-zh-aria-label="主导航" data-en-aria-label="Primary navigation">
+        <a class="nav-link" href="index.html" data-zh="首页" data-en="Home">首页</a>
+        <a class="nav-link" href="about.html" data-zh="关于" data-en="About">关于</a>
+        <a class="nav-link" href="fields.html" data-zh="创作领域" data-en="Fields">创作领域</a>
+        <a class="nav-link" href="projects.html" aria-current="page" data-zh="作品" data-en="Projects">作品</a>
+        <a class="nav-link" href="activities.html" data-zh="活动" data-en="Activities">活动</a>
+        <a class="nav-link" href="join.html" data-zh="加入我们" data-en="Join Us">加入我们</a>
+        <div class="mobile-menu__footer">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>VIRTUAL CREATION CLUB</p>
+          <a class="text-link text-link--underline" href="join.html" data-zh="加入 V-Lab" data-en="Join V-Lab">加入 V-Lab</a>
+        </div>
+      </nav>
+      <div class="header__actions">
+        <div class="lang-switch" role="group" aria-label="语言选择" data-zh-aria-label="语言选择" data-en-aria-label="Language selection">
+          <button class="lang-switch__btn" type="button" data-set-lang="zh" aria-pressed="true" aria-label="切换到中文" data-zh-aria-label="切换到中文" data-en-aria-label="Switch to Chinese">中</button>
+          <button class="lang-switch__btn" type="button" data-set-lang="en" aria-pressed="false" aria-label="切换到英文" data-zh-aria-label="切换到英文" data-en-aria-label="Switch to English">EN</button>
+        </div>
+        <a class="header__cta" href="join.html">
+          <span data-zh="加入我们" data-en="Join Us">加入我们</span>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 12.5 12.5 3.5M5.2 3.5h7.3v7.3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="打开菜单" data-zh-aria-label="打开菜单" data-en-aria-label="Open menu">
+          <span class="menu-toggle__lines" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+    <p class="sr-only" data-lang-status aria-live="polite"></p>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero__grid" aria-hidden="true"></div>
+      <div class="page-hero__glow" aria-hidden="true"></div>
+      <div class="shell page-hero__content">
+        <p class="eyebrow page-hero__eyebrow"><span class="eyebrow__dot"></span><span data-zh="作品展示" data-en="Selected Work">作品展示</span></p>
+        <h1 class="page-hero__title" id="page-title"><span data-zh="作品" data-en="WORKS">作品</span><br><span data-zh="WORKS." data-en="IN THE MAKING.">WORKS.</span></h1>
+        <div class="page-hero__lower">
+          <p class="page-hero__lead" data-zh="这里应该出现真实的作品、真实的制作过程，以及真实的署名。在资料到位之前，我们选择明确标记示例，而不是编造成果。" data-en="This is where real work, real process and real credits should appear. Until that material is ready, we mark samples clearly instead of inventing outcomes.">这里应该出现真实的作品、真实的制作过程，以及真实的署名。在资料到位之前，我们选择明确标记示例，而不是编造成果。</p>
+          <div class="page-hero__meta">
+            <span class="page-hero__index">04 / ARCHIVE</span>
+            <span>06 ENTRIES</span>
+            <span data-zh="全部为示例" data-en="All samples">全部为示例</span>
+          </div>
+        </div>
+        <div class="page-hero__line" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <div class="projects-toolbar" data-project-filters>
+      <div class="shell projects-toolbar__inner">
+        <div class="filter-list" role="group" aria-label="按领域筛选作品" data-zh-aria-label="按领域筛选作品" data-en-aria-label="Filter projects by field">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true" data-zh="全部" data-en="All">全部</button>
+          <button class="filter-btn" type="button" data-filter="animation" aria-pressed="false" data-zh="数字动画" data-en="Animation">数字动画</button>
+          <button class="filter-btn" type="button" data-filter="architecture" aria-pressed="false" data-zh="虚拟建造" data-en="Architecture">虚拟建造</button>
+          <button class="filter-btn" type="button" data-filter="vr" aria-pressed="false" data-zh="VR 探索" data-en="VR">VR 探索</button>
+          <button class="filter-btn" type="button" data-filter="maker" aria-pressed="false" data-zh="创客制造" data-en="Maker">创客制造</button>
+        </div>
+        <p class="projects-toolbar__count" data-project-count>06 ENTRIES</p>
+      </div>
+    </div>
+
+    <section class="section" aria-labelledby="gallery-title">
+      <div class="shell">
+        <h2 class="sr-only" id="gallery-title" data-zh="作品列表" data-en="Project list">作品列表</h2>
+        <p class="projects-sample-note"><strong data-zh="示例内容说明：" data-en="About these samples:">示例内容说明：</strong><span data-zh="以下六件“作品”仅用于展示画廊、筛选与详情弹窗的交互方式。名称、画面与项目笔记均为占位内容，不代表社团或成员的真实成果。" data-en="The six entries below exist only to demonstrate the gallery, filtering and detail dialog. Titles, visuals and notes are placeholders, not real work by the club or its members.">以下六件“作品”仅用于展示画廊、筛选与详情弹窗的交互方式。名称、画面与项目笔记均为占位内容，不代表社团或成员的真实成果。</span></p>
+        <div class="project-grid" data-project-grid></div>
+        <p class="projects-empty" data-projects-empty data-zh="该领域暂时没有作品。" data-en="No projects in this field yet.">该领域暂时没有作品。</p>
+      </div>
+    </section>
+
+    <section class="join-cta" aria-labelledby="join-title-projects">
+      <div class="join-cta__bg" aria-hidden="true"></div>
+      <div class="join-cta__ring" aria-hidden="true"></div>
+      <div class="shell join-cta__content">
+        <p class="eyebrow reveal"><span class="eyebrow__dot"></span><span data-zh="下一件作品" data-en="The next piece">下一件作品</span></p>
+        <h2 class="join-cta__title reveal" id="join-title-projects"><span data-zh="也许就会" data-en="Might begin">也许就会</span><br><span data-zh="从你的想法开始。" data-en="with your idea.">从你的想法开始。</span></h2>
+        <p class="join-cta__cn reveal" data-zh="作品不是加入社团的前提，而是加入之后自然发生的结果。" data-en="A portfolio is not a requirement to join. It is what happens after you start.">作品不是加入社团的前提，而是加入之后自然发生的结果。</p>
+        <div class="join-cta__actions reveal">
+          <a class="btn btn--primary btn--large" href="join.html" data-zh="带着想法加入" data-en="JOIN WITH AN IDEA">带着想法加入</a>
+          <a class="btn btn--ghost btn--large" href="fields.html" data-zh="查看创作领域" data-en="Explore the fields">查看创作领域</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="project-modal" data-project-modal aria-labelledby="project-modal-title">
+    <div class="project-modal__scroll">
+      <div class="project-modal__cover" data-modal-cover>
+        <button class="project-modal__close" type="button" data-modal-close aria-label="关闭作品详情" data-zh-aria-label="关闭作品详情" data-en-aria-label="Close project details">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+        </button>
+        <span class="tag tag--warm project-modal__badge" data-modal-badge data-zh="示例内容" data-en="Sample">示例内容</span>
+      </div>
+      <div class="project-modal__body">
+        <div class="project-modal__meta" data-modal-meta></div>
+        <h2 class="project-modal__title" id="project-modal-title" data-modal-title></h2>
+        <div class="project-modal__grid">
+          <div class="project-modal__desc" data-modal-desc></div>
+          <aside>
+            <p class="project-modal__label" data-modal-label>技术关键词</p>
+            <div class="tag-list project-modal__tags" data-modal-tags></div>
+          </aside>
+        </div>
+        <p class="project-modal__note" data-modal-note></p>
+        <div class="project-modal__video" data-modal-video hidden>
+          <span data-video-title data-zh="视频展示区预留" data-en="Video area reserved">视频展示区预留</span>
+          <span data-video-note data-zh="待真实作品视频" data-en="Awaiting real footage">待真实作品视频</span>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html" aria-label="V-Lab 首页" data-zh-aria-label="V-Lab 首页" data-en-aria-label="V-Lab home">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none"><path d="M2.4 3.1 8 13.1 13.6 3.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.2" cy="3.2" r="1.25" fill="#38bdf8"/></svg>
+            </span>
+            <span class="brand__word"><span class="brand__name">V-LAB</span><span class="brand__sub" data-zh="虚拟创制社" data-en="Virtual Creation Club">虚拟创制社</span></span>
+          </a>
+          <p class="footer__tagline">CREATE BEYOND LIMITS.</p>
+          <p class="footer__desc" data-zh="V-Lab 虚拟创制社，一个以数字技术为基础、以创意实践为核心的校园科技创作社团。" data-en="V-Lab is a student technology and creative-practice club built around digital making.">V-Lab 虚拟创制社，一个以数字技术为基础、以创意实践为核心的校园科技创作社团。</p>
+        </div>
+        <div>
+          <h2 class="footer__heading" data-zh="探索" data-en="Explore">探索</h2>
+          <nav class="footer__links" aria-label="页脚导航" data-zh-aria-label="页脚导航" data-en-aria-label="Footer navigation">
+            <a href="index.html" data-zh="首页" data-en="Home">首页</a><a href="about.html" data-zh="关于我们" data-en="About">关于我们</a><a href="fields.html" data-zh="创作领域" data-en="Fields">创作领域</a>
+          </nav>
+        </div>
+        <div>
+          <h2 class="footer__heading" data-zh="参与" data-en="Take Part">参与</h2>
+          <nav class="footer__links" aria-label="参与链接" data-zh-aria-label="参与链接" data-en-aria-label="Participation links">
+            <a href="projects.html" data-zh="作品展示" data-en="Projects">作品展示</a><a href="activities.html" data-zh="社团活动" data-en="Activities">社团活动</a><a href="join.html" data-zh="加入我们" data-en="Join Us">加入我们</a>
+          </nav>
+        </div>
+        <div>
+          <h2 class="footer__heading" data-zh="联系" data-en="Contact">联系</h2>
+          <div class="footer__contact-list" data-footer-contacts></div>
+          <h2 class="footer__heading" style="margin-top: 1.8rem" data-zh="社交媒体" data-en="Social">社交媒体</h2>
+          <div class="footer__links" data-footer-socials></div>
+        </div>
+      </div>
+      <p class="footer__wordmark" aria-hidden="true">V-LAB</p>
+      <div class="footer__bottom">
+        <p>© <span data-current-year>2026</span> V-LAB · <span data-zh="虚拟创制社" data-en="Virtual Creation Club">虚拟创制社</span></p>
+        <p data-zh="保持好奇，持续创造。" data-en="Stay curious. Keep creating.">保持好奇，持续创造。</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

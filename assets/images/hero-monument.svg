@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" fill="none">
+  <defs>
+    <linearGradient id="hero-edge" x1="470" y1="300" x2="930" y2="790" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset=".45" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity=".15"/>
+    </linearGradient>
+    <linearGradient id="hero-face-left" x1="560" y1="310" x2="710" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DBEAFE" stop-opacity=".17"/>
+      <stop offset=".55" stop-color="#60A5FA" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#0F1B33" stop-opacity=".02"/>
+    </linearGradient>
+    <linearGradient id="hero-face-right" x1="710" y1="380" x2="900" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D4ED8" stop-opacity=".28"/>
+      <stop offset=".6" stop-color="#0B1730" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity=".06"/>
+    </linearGradient>
+    <linearGradient id="hero-slit" x1="710" y1="420" x2="710" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E0F2FE" stop-opacity=".95"/>
+      <stop offset=".4" stop-color="#38BDF8" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="hero-halo" cx="0" cy="0" r="1" gradientTransform="translate(720 510) rotate(90) scale(360 470)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB" stop-opacity=".5"/>
+      <stop offset=".55" stop-color="#0EA5E9" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#020617" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hero-orb" cx="0" cy="0" r="1" gradientTransform="translate(720 260) rotate(90) scale(110)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E0F2FE"/>
+      <stop offset=".28" stop-color="#7DD3FC" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="hero-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="hero-blur-sm" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="720" cy="530" rx="520" ry="470" fill="url(#hero-halo)"/>
+  <ellipse cx="720" cy="530" rx="300" ry="420" fill="#2563EB" opacity=".08" filter="url(#hero-blur)"/>
+  <ellipse cx="720" cy="238" rx="118" ry="100" fill="url(#hero-orb)" opacity=".75"/>
+
+  <g stroke="#93C5FD" opacity=".34">
+    <ellipse cx="720" cy="510" rx="475" ry="142" transform="rotate(-16 720 510)"/>
+    <ellipse cx="720" cy="510" rx="390" ry="94" transform="rotate(19 720 510)" opacity=".5"/>
+    <ellipse cx="720" cy="510" rx="560" ry="208" transform="rotate(-5 720 510)" opacity=".24"/>
+  </g>
+
+  <g stroke="#60A5FA" stroke-width=".8" opacity=".2">
+    <path d="M720 640 720 1000"/>
+    <path d="M720 640 480 1000"/><path d="M720 640 590 1000"/><path d="M720 640 660 1000"/>
+    <path d="M720 640 960 1000"/><path d="M720 640 850 1000"/><path d="M720 640 780 1000"/>
+    <path d="M720 640 340 1000"/><path d="M720 640 180 1000"/><path d="M720 640 40 1000"/>
+    <path d="M720 640 1100 1000"/><path d="M720 640 1260 1000"/><path d="M720 640 1400 1000"/>
+    <path d="M340 760h760M210 850h1020M80 960h1240"/>
+  </g>
+
+  <g opacity=".55">
+    <circle cx="260" cy="300" r="1.4" fill="#BAE6FD"/>
+    <circle cx="1076" cy="228" r="1.8" fill="#BAE6FD"/>
+    <circle cx="1180" cy="420" r="1.1" fill="#93C5FD"/>
+    <circle cx="340" cy="530" r="1.2" fill="#93C5FD"/>
+    <circle cx="940" cy="162" r="1" fill="#E0F2FE"/>
+    <circle cx="480" cy="180" r=".9" fill="#E0F2FE"/>
+    <circle cx="1260" cy="300" r=".8" fill="#60A5FA"/>
+    <circle cx="200" cy="430" r=".8" fill="#60A5FA"/>
+    <path d="m1080 540 14 0m-7-7 0 14M312 680l10 0m-5-5 0 10" stroke="#7DD3FC" stroke-width=".8"/>
+  </g>
+
+  <g filter="url(#hero-blur-sm)" opacity=".6">
+    <path d="M720 410v260" stroke="#38BDF8" stroke-width="20" opacity=".2"/>
+  </g>
+
+  <g>
+    <path d="M548 358 702 272l204 104-204 104-154-122Z" fill="#0F1E39" opacity=".66" stroke="url(#hero-edge)" stroke-width="1.2"/>
+    <path d="m548 358 154 122v302L548 678V358Z" fill="url(#hero-face-left)" stroke="url(#hero-edge)" stroke-width="1.4"/>
+    <path d="m906 376-204-104v406l204 104V376Z" fill="url(#hero-face-right)" stroke="url(#hero-edge)" stroke-width="1.2"/>
+    <path d="m702 480 204-104v126L702 606V480Z" fill="#0B1831" opacity=".68"/>
+    <path d="m548 482 154 122v126L548 608V482Z" fill="#0E1F3D" opacity=".48"/>
+    <path d="M702 272v334" stroke="#DBEAFE" stroke-opacity=".5"/>
+    <path d="M660 440v214" stroke="url(#hero-slit)" stroke-width="2"/>
+    <path d="M744 438v218" stroke="url(#hero-slit)" stroke-width="2"/>
+    <path d="m548 491 154 104 204-108" stroke="#BAE6FD" stroke-opacity=".16" stroke-width=".9"/>
+    <path d="m548 574 154 104 204-108" stroke="#BAE6FD" stroke-opacity=".1" stroke-width=".9"/>
+    <path d="M702 606v207" stroke="#7DD3FC" stroke-opacity=".24"/>
+  </g>
+
+  <g stroke="#93C5FD" stroke-width=".8" opacity=".45">
+    <path d="M468 620v-82h18M1068 744v-78h-16"/>
+    <path d="M452 306v42m0-21h16M1018 566v38m0-19h14" />
+  </g>
+
+  <g>
+    <path d="m1116 642 44 26v76l-44 26-44-26v-76l44-26Z" fill="#132341" fill-opacity=".45" stroke="#60A5FA" stroke-opacity=".5"/>
+    <path d="m1116 642 44 26-44 26-44-26 44-26Z" fill="#93C5FD" fill-opacity=".1" stroke="#93C5FD" stroke-opacity=".4"/>
+    <path d="M1116 694v76" stroke="#93C5FD" stroke-opacity=".34"/>
+  </g>
+  <g opacity=".7">
+    <path d="m330 758 30 18v52l-30 18-30-18v-52l30-18Z" fill="#0B1830" stroke="#38BDF8" stroke-opacity=".42"/>
+    <path d="m330 758 30 18-30 17-30-17 30-18Z" fill="#7DD3FC" fill-opacity=".1" stroke="#7DD3FC" stroke-opacity=".32"/>
+  </g>
+
+  <g stroke="#38BDF8" opacity=".7">
+    <path d="M700 872h40" stroke-width="1.4"/>
+    <path d="M720 852v40" stroke-width="1.4"/>
+    <circle cx="720" cy="872" r="3" fill="#38BDF8" stroke="none"/>
+  </g>
+</svg>

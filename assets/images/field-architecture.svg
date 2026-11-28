@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="ar-bg" x1="200" y1="0" x2="920" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1428"/>
+      <stop offset=".55" stop-color="#0A1427"/>
+      <stop offset="1" stop-color="#16233A"/>
+    </linearGradient>
+    <linearGradient id="ar-left" x1="330" y1="300" x2="560" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#93C5FD" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#1D4ED8" stop-opacity=".02"/>
+    </linearGradient>
+    <linearGradient id="ar-right" x1="620" y1="300" x2="900" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#0B1730" stop-opacity=".04"/>
+    </linearGradient>
+    <linearGradient id="ar-beam" x1="250" y1="80" x2="900" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E0F2FE" stop-opacity=".8"/>
+      <stop offset=".5" stop-color="#38BDF8" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ar-glow" cx="0" cy="0" r="1" gradientTransform="translate(640 360) rotate(90) scale(440 520)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D4ED8" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#0B1428" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#ar-bg)"/>
+  <rect width="1200" height="900" fill="url(#ar-glow)"/>
+  <g stroke="#60A5FA" opacity=".12" stroke-width=".7">
+    <path d="M0 690 1200 520M0 780 1200 610M0 870 1200 700M200 900 560 0M420 900 720 0M640 900 880 0M860 900 1040 0"/>
+  </g>
+  <g opacity=".8">
+    <path d="M335 570 590 394l275 144-275 161-255-129Z" fill="#0B1930" stroke="#60A5FA" stroke-opacity=".2"/>
+    <path d="M590 394v305" stroke="#93C5FD" stroke-opacity=".25"/>
+    <path d="M335 570v92l255 129v-92l-255-129Z" fill="#0B1730" stroke="#60A5FA" stroke-opacity=".12"/>
+    <path d="M865 538v96l-275 157v-92l275-161Z" fill="#10203A" stroke="#60A5FA" stroke-opacity=".2"/>
+  </g>
+  <g>
+    <path d="m460 277 125-77 120 70-120 78-125-71Z" fill="#152743" stroke="#93C5FD" stroke-opacity=".36"/>
+    <path d="m460 277 125 71v230l-125-78V277Z" fill="url(#ar-left)" stroke="#93C5FD" stroke-opacity=".3"/>
+    <path d="m705 270-120-70v301l120 77V270Z" fill="url(#ar-right)" stroke="#93C5FD" stroke-opacity=".22"/>
+    <path d="M585 348v230M460 300l125 71 120-72" stroke="#BAE6FD" stroke-opacity=".2"/>
+    <path d="M585 348v-96" stroke="url(#ar-beam)" stroke-width="1.4"/>
+    <path d="M548 367v168M622 367v168" stroke="#7DD3FC" stroke-opacity=".14"/>
+  </g>
+  <g opacity=".72">
+    <path d="m760 189 103-59 95 53-95 63-103-57Z" fill="#10213C" stroke="#60A5FA" stroke-opacity=".25"/>
+    <path d="m760 189 103 57v137l-103-61V189Z" fill="#132642" fill-opacity=".5" stroke="#60A5FA" stroke-opacity=".16"/>
+    <path d="m958 183-95-53v134l95 61V183Z" fill="#193151" fill-opacity=".36" stroke="#60A5FA" stroke-opacity=".2"/>
+  </g>
+  <g opacity=".5">
+    <path d="m231 344 65-38 61 35-61 39-65-36Z" fill="#0E1B31" stroke="#93C5FD" stroke-opacity=".22"/>
+    <path d="m231 344 65 36v112l-65-40V344Z" fill="#0D1930" stroke="#93C5FD" stroke-opacity=".13"/>
+    <path d="m357 341-61-35v107l61 39V341Z" fill="#13233D" stroke="#93C5FD" stroke-opacity=".16"/>
+  </g>
+  <g stroke="#93C5FD" stroke-width=".8" opacity=".5">
+    <path d="M130 200v54m0-27h25M1040 260v54m0-27h-22M900 700h54m-27 0v22"/>
+  </g>
+  <g font-family="monospace" fill="#93C5FD" opacity=".52" font-size="12" letter-spacing="3">
+    <text x="82" y="118">SPATIAL GRID / 04</text>
+    <text x="866" y="814">DIGITAL TERRITORY</text>
+  </g>
+  <g fill="#BAE6FD" opacity=".55">
+    <circle cx="322" cy="180" r="1.6"/><circle cx="884" cy="132" r="2"/><circle cx="1013" cy="405" r="1.2"/><circle cx="169" cy="614" r="1.5"/>
+  </g>
+</svg>

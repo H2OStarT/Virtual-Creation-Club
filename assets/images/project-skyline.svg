@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="sky-bg" x1="120" y1="60" x2="1080" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071021"/>
+      <stop offset=".5" stop-color="#0B1830"/>
+      <stop offset="1" stop-color="#16243D"/>
+    </linearGradient>
+    <linearGradient id="sky-tower" x1="410" y1="220" x2="820" y2="860" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E3A5F"/>
+      <stop offset=".55" stop-color="#0D1B30"/>
+      <stop offset="1" stop-color="#07101F"/>
+    </linearGradient>
+    <linearGradient id="sky-edge" x1="390" y1="160" x2="880" y2="870" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E0F2FE" stop-opacity=".7"/>
+      <stop offset=".4" stop-color="#60A5FA" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sky-glow" cx="0" cy="0" r="1" gradientTransform="translate(590 310) rotate(90) scale(470 360)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#071021" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sky-floor" x1="600" y1="650" x2="600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#080F20" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky-bg)"/>
+  <rect width="1200" height="900" fill="url(#sky-glow)"/>
+  <g stroke="#60A5FA" stroke-width=".6" opacity=".13">
+    <path d="M600 0v900M0 640h1200M0 720h1200M0 810h1200"/>
+    <path d="m120 900 480-310M1080 900 600 590M350 900 600 590M850 900 600 590M0 700 600 590M1200 700 600 590"/>
+  </g>
+  <g opacity=".5">
+    <path d="M250 560V388l60-42v214h-60Z" fill="#0F1D32" stroke="#60A5FA" stroke-opacity=".2"/>
+    <path d="M310 346v256l-60-42V388l60-42Z" fill="#15263D" fill-opacity=".4" stroke="#60A5FA" stroke-opacity=".15"/>
+    <path d="M870 500V268l92-52v284h-92Z" fill="#0D192C" stroke="#60A5FA" stroke-opacity=".22"/>
+    <path d="M962 216v336l-92-52V268l92-52Z" fill="#152740" fill-opacity=".42" stroke="#60A5FA" stroke-opacity=".1"/>
+  </g>
+  <g>
+    <path d="M440 546 590 446l198 109-198 123-150-132Z" fill="#0A1526" stroke="#60A5FA" stroke-opacity=".2"/>
+    <path d="m440 546 150 132v-27L460 536l-20 10Z" fill="#060F1D"/>
+    <path d="M590 446v222" stroke="#93C5FD" stroke-opacity=".25"/>
+    <path d="M500 236 630 156l176 94-175 103-131-117Z" fill="#10213A" stroke="url(#sky-edge)"/>
+    <path d="m500 236 131 117v193L500 429V236Z" fill="url(#sky-tower)" stroke="url(#sky-edge)" stroke-width="1.1"/>
+    <path d="m806 250-175-94v366l175 98V250Z" fill="#0A1628" stroke="url(#sky-edge)" stroke-opacity=".6"/>
+    <path d="m500 320 131 97 175-109" stroke="#93C5FD" stroke-opacity=".18"/>
+    <path d="M574 260v287M700 250v306" stroke="#7DD3FC" stroke-opacity=".28"/>
+    <path d="M540 348v84m62-49v107m60-126v97" stroke="#BAE6FD" stroke-opacity=".4"/>
+  </g>
+  <g opacity=".6">
+    <path d="M936 662v-92l48-28v100l-48 20Z" fill="#0B192D" stroke="#60A5FA" stroke-opacity=".2"/>
+    <path d="m984 542 72 40v58l-72-38v-60Z" fill="#14263F" fill-opacity=".36" stroke="#60A5FA" stroke-opacity=".14"/>
+  </g>
+  <rect y="650" width="1200" height="250" fill="url(#sky-floor)"/>
+  <g stroke="#7DD3FC" opacity=".42">
+    <circle cx="600" cy="446" r="310" stroke-dasharray="1 18"/>
+    <path d="M600 108v42M600 742v42M262 446h42M896 446h42"/>
+  </g>
+  <g font-family="monospace" fill="#93C5FD" opacity=".55" font-size="12" letter-spacing="3">
+    <text x="72" y="104">CONCEPT / VIRTUAL TERRITORY</text>
+    <text x="874" y="830">SKYLINE PROTOCOL</text>
+  </g>
+</svg>

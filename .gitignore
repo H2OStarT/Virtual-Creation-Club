@@ -1,0 +1,36 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.local
+.idea/
+.vscode/
+*.suo
+*.user
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+.cache/
+.tmp/
+temp/
+tmp/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# Build output and dependency folders
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+
+# Pre-existing nested repository scaffold: preserved untouched, not part of this project
+/Virtual Creation Club/

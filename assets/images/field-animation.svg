@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="an-bg" x1="100" y1="40" x2="1120" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1730"/>
+      <stop offset=".55" stop-color="#0A1226"/>
+      <stop offset="1" stop-color="#111D33"/>
+    </linearGradient>
+    <linearGradient id="an-ribbon-a" x1="150" y1="230" x2="1020" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#60A5FA"/>
+      <stop offset=".7" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="an-ribbon-b" x1="230" y1="700" x2="1050" y2="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D4ED8" stop-opacity="0"/>
+      <stop offset=".4" stop-color="#7DD3FC" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="an-frame" x1="420" y1="180" x2="830" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#93C5FD"/>
+      <stop offset="1" stop-color="#1D4ED8" stop-opacity=".15"/>
+    </linearGradient>
+    <radialGradient id="an-glow" cx="0" cy="0" r="1" gradientTransform="translate(620 430) rotate(90) scale(390 540)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#0B1730" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="an-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#an-bg)"/>
+  <rect width="1200" height="900" fill="url(#an-glow)"/>
+  <g stroke="#60A5FA" stroke-width=".6" opacity=".12">
+    <path d="M0 150h1200M0 300h1200M0 450h1200M0 600h1200M0 750h1200"/>
+    <path d="M150 0v900M300 0v900M450 0v900M600 0v900M750 0v900M900 0v900M1050 0v900"/>
+  </g>
+  <g filter="url(#an-blur)" opacity=".55">
+    <path d="M150 380c180-220 360 220 540 0s330-140 420-10" stroke="#2563EB" stroke-width="44"/>
+  </g>
+  <g>
+    <rect x="345" y="220" width="490" height="420" rx="2" stroke="#93C5FD" stroke-opacity=".18"/>
+    <rect x="390" y="180" width="490" height="420" rx="2" stroke="#93C5FD" stroke-opacity=".12"/>
+    <rect x="300" y="260" width="490" height="420" rx="2" stroke="#93C5FD" stroke-opacity=".1"/>
+  </g>
+  <path d="M130 563c135-185 256-223 367-119 118 111 172 119 277 19 105-99 198-72 296 31" stroke="url(#an-ribbon-a)" stroke-width="2.4"/>
+  <path d="M172 590c126-147 241-177 343-86 116 103 176 108 277 17 109-98 196-58 270 22" stroke="url(#an-ribbon-b)" stroke-width="1.2" opacity=".8"/>
+  <path d="M90 520c160-244 301-266 429-133 126 131 195 130 318 1 111-116 209-113 327-12" stroke="#60A5FA" stroke-width=".8" opacity=".35"/>
+  <g>
+    <circle cx="620" cy="426" r="138" stroke="#93C5FD" stroke-opacity=".18"/>
+    <circle cx="620" cy="426" r="97" stroke="#93C5FD" stroke-opacity=".24"/>
+    <circle cx="620" cy="426" r="56" stroke="#DBEAFE" stroke-opacity=".4"/>
+    <circle cx="620" cy="426" r="8" fill="#BAE6FD"/>
+    <circle cx="620" cy="426" r="21" stroke="#7DD3FC" stroke-opacity=".48"/>
+    <path d="M620 260v54M620 538v54M454 426h54M732 426h54" stroke="#93C5FD" stroke-opacity=".4"/>
+  </g>
+  <g fill="#BAE6FD">
+    <circle cx="250" cy="260" r="2.2" opacity=".8"/>
+    <circle cx="1000" cy="300" r="1.8" opacity=".55"/>
+    <circle cx="900" cy="715" r="1.4" opacity=".5"/>
+    <circle cx="330" cy="690" r="1.2" opacity=".4"/>
+  </g>
+  <g stroke="#93C5FD" stroke-width=".8" opacity=".55">
+    <path d="M130 254h44m-44-12v24M1070 690h-44m44-12v24"/>
+  </g>
+  <g font-family="monospace" fill="#93C5FD" opacity=".55" font-size="12" letter-spacing="3">
+    <text x="92" y="112">FRAME / 024</text>
+    <text x="954" y="812">MOTION STUDY</text>
+  </g>
+</svg>

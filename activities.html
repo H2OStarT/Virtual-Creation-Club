@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-zh="社团活动 — V-Lab 虚拟创制社" data-en="Activities — V-Lab Virtual Creation Club">社团活动 — V-Lab 虚拟创制社</title>
+  <meta name="description" content="了解 V-Lab 的活动形式、创作交流、技术实践与未来计划。" data-zh="了解 V-Lab 的活动形式、创作交流、技术实践与未来计划。" data-en="Learn about V-Lab’s activity formats, creative exchange, technical practice and future plans.">
+  <meta name="theme-color" content="#080f20">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="V-Lab Virtual Creation Club">
+  <meta property="og:title" content="社团活动 — V-Lab 虚拟创制社" data-zh="社团活动 — V-Lab 虚拟创制社" data-en="Activities — V-Lab Virtual Creation Club">
+  <meta property="og:description" content="一起学习、一起制作、一起分享。" data-zh="一起学习、一起制作、一起分享。" data-en="Learn together, make together, share together.">
+  <meta property="og:image" content="assets/images/og-cover.svg">
+  <meta property="og:locale" content="zh_CN" data-zh-content="zh_CN" data-en-content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>
+    document.documentElement.classList.add("js");
+    window.setTimeout(function () {
+      if (!document.documentElement.classList.contains("animations-ready")) {
+        document.documentElement.classList.add("animations-fallback");
+      }
+    }, 2200);
+  </script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-zh="跳至主要内容" data-en="Skip to main content">跳至主要内容</a>
+
+  <header class="site-header" data-header>
+    <div class="shell header__inner">
+      <a class="brand" href="index.html" aria-label="V-Lab 首页" data-zh-aria-label="V-Lab 首页" data-en-aria-label="V-Lab home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 16 16" fill="none"><path d="M2.4 3.1 8 13.1 13.6 3.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.2" cy="3.2" r="1.25" fill="#38bdf8"/></svg>
+        </span>
+        <span class="brand__word"><span class="brand__name">V-LAB</span><span class="brand__sub" data-zh="虚拟创制社" data-en="Virtual Creation Club">虚拟创制社</span></span>
+      </a>
+      <nav class="primary-nav" id="primary-nav" aria-label="主导航" data-zh-aria-label="主导航" data-en-aria-label="Primary navigation">
+        <a class="nav-link" href="index.html" data-zh="首页" data-en="Home">首页</a>
+        <a class="nav-link" href="about.html" data-zh="关于" data-en="About">关于</a>
+        <a class="nav-link" href="fields.html" data-zh="创作领域" data-en="Fields">创作领域</a>
+        <a class="nav-link" href="projects.html" data-zh="作品" data-en="Projects">作品</a>
+        <a class="nav-link" href="activities.html" aria-current="page" data-zh="活动" data-en="Activities">活动</a>
+        <a class="nav-link" href="join.html" data-zh="加入我们" data-en="Join Us">加入我们</a>
+        <div class="mobile-menu__footer">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>VIRTUAL CREATION CLUB</p>
+          <a class="text-link text-link--underline" href="join.html" data-zh="加入 V-Lab" data-en="Join V-Lab">加入 V-Lab</a>
+        </div>
+      </nav>
+      <div class="header__actions">
+        <div class="lang-switch" role="group" aria-label="语言选择" data-zh-aria-label="语言选择" data-en-aria-label="Language selection">
+          <button class="lang-switch__btn" type="button" data-set-lang="zh" aria-pressed="true" aria-label="切换到中文" data-zh-aria-label="切换到中文" data-en-aria-label="Switch to Chinese">中</button>
+          <button class="lang-switch__btn" type="button" data-set-lang="en" aria-pressed="false" aria-label="切换到英文" data-zh-aria-label="切换到英文" data-en-aria-label="Switch to English">EN</button>
+        </div>
+        <a class="header__cta" href="join.html">
+          <span data-zh="加入我们" data-en="Join Us">加入我们</span>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 12.5 12.5 3.5M5.2 3.5h7.3v7.3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="打开菜单" data-zh-aria-label="打开菜单" data-en-aria-label="Open menu">
+          <span class="menu-toggle__lines" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+    <p class="sr-only" data-lang-status aria-live="polite"></p>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero__grid" aria-hidden="true"></div>
+      <div class="page-hero__glow" aria-hidden="true"></div>
+      <div class="shell page-hero__content">
+        <p class="eyebrow page-hero__eyebrow"><span class="eyebrow__dot"></span><span data-zh="社团活动" data-en="Activities">社团活动</span></p>
+        <h1 class="page-hero__title" id="page-title"><span data-zh="一起" data-en="MAKE">一起</span><br><span data-zh="做点东西。" data-en="TOGETHER.">做点东西。</span></h1>
+        <div class="page-hero__lower">
+          <p class="page-hero__lead" data-zh="活动不是流程表演，而是成员真正见面、学习、动手和交换想法的时刻。我们把时间留给制作与讨论。" data-en="Activities are not a performance of process. They are the times members actually meet, learn, make and exchange ideas. We leave room for making and discussion.">活动不是流程表演，而是成员真正见面、学习、动手和交换想法的时刻。我们把时间留给制作与讨论。</p>
+          <div class="page-hero__meta">
+            <span class="page-hero__index">05 / GATHER</span>
+            <span>06 FORMATS</span>
+            <span data-zh="活动资料待更新" data-en="Details to be updated">活动资料待更新</span>
+          </div>
+        </div>
+        <div class="page-hero__line" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="section activity-formats" aria-labelledby="formats-title">
+      <div class="shell">
+        <div class="activity-formats__head">
+          <div class="reveal">
+            <p class="eyebrow"><span class="eyebrow__dot"></span><span data-zh="活动形式" data-en="Formats">活动形式</span></p>
+            <h2 class="section-title" id="formats-title" data-zh="我们如何聚在一起。" data-en="How we gather.">我们如何聚在一起。</h2>
+          </div>
+          <p class="activity-formats__meta">DAILY PRACTICE<br>SHARING / MAKING</p>
+        </div>
+
+        <div class="activities-notice reveal">
+          <span class="activities-notice__mark" aria-hidden="true">i</span>
+          <p data-zh="以下为社团计划开展的活动形式，用于说明我们如何组织活动，不代表已经发生的具体场次。真实日期、地点与参与信息将在确认后发布。" data-en="The formats below describe how the club plans to organise activities. They do not represent specific sessions that have already taken place. Real dates, locations and participation details will be published once confirmed.">以下为社团计划开展的活动形式，用于说明我们如何组织活动，不代表已经发生的具体场次。真实日期、地点与参与信息将在确认后发布。</p>
+        </div>
+
+        <div class="activity-grid" data-activity-grid></div>
+      </div>
+    </section>
+
+    <section class="section rhythm" aria-labelledby="rhythm-title">
+      <div class="shell">
+        <div class="rhythm__head">
+          <div class="reveal">
+            <p class="eyebrow"><span class="eyebrow__dot"></span><span data-zh="一次活动的节奏" data-en="The rhythm">一次活动的节奏</span></p>
+            <h2 class="section-title" id="rhythm-title" data-zh="从想法到分享。" data-en="From idea to sharing.">从想法到分享。</h2>
+          </div>
+          <p class="rhythm__intro reveal" data-zh="比起一次性讲座，我们更希望每次活动都留下可以继续推进的东西。" data-en="Rather than one-off lectures, we want each session to leave something that can keep moving.">比起一次性讲座，我们更希望每次活动都留下可以继续推进的东西。</p>
+        </div>
+        <div class="rhythm__timeline">
+          <div class="rhythm-step reveal">
+            <span class="rhythm-step__index">01</span>
+            <h3 class="rhythm-step__title"><span data-zh="发起" data-en="Propose">发起</span><span>PROPOSE</span></h3>
+            <p class="rhythm-step__desc" data-zh="提出一个想尝试的方向、一个技术问题，或一个不完整的点子。" data-en="Bring a direction, a technical question or an incomplete idea worth trying.">提出一个想尝试的方向、一个技术问题，或一个不完整的点子。</p>
+          </div>
+          <div class="rhythm-step reveal">
+            <span class="rhythm-step__index">02</span>
+            <h3 class="rhythm-step__title"><span data-zh="共学" data-en="Learn">共学</span><span>LEARN</span></h3>
+            <p class="rhythm-step__desc" data-zh="由有经验的成员带入门，或者一起查资料、拆解案例、测试工具。" data-en="Learn from experienced members, or research together, break down references and test tools.">由有经验的成员带入门，或者一起查资料、拆解案例、测试工具。</p>
+          </div>
+          <div class="rhythm-step reveal">
+            <span class="rhythm-step__index">03</span>
+            <h3 class="rhythm-step__title"><span data-zh="制作" data-en="Make">制作</span><span>MAKE</span></h3>
+            <p class="rhythm-step__desc" data-zh="把大部分时间留给动手。允许卡住，也允许用不完美的方式先做出来。" data-en="Give most of the time to making. Getting stuck is allowed, and so is a first version that is not perfect.">把大部分时间留给动手。允许卡住，也允许用不完美的方式先做出来。</p>
+          </div>
+          <div class="rhythm-step reveal">
+            <span class="rhythm-step__index">04</span>
+            <h3 class="rhythm-step__title"><span data-zh="分享" data-en="Share">分享</span><span>SHARE</span></h3>
+            <p class="rhythm-step__desc" data-zh="展示进展、解释选择、记录问题。下一次活动从这次停下的地方继续。" data-en="Show progress, explain choices and record problems. The next session continues where this one stopped.">展示进展、解释选择、记录问题。下一次活动从这次停下的地方继续。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section activity-plans" aria-labelledby="plans-title">
+      <div class="shell">
+        <div class="activity-plans__head">
+          <div class="reveal">
+            <p class="eyebrow"><span class="eyebrow__dot"></span><span data-zh="未来活动计划" data-en="Future plans">未来活动计划</span></p>
+            <h2 class="section-title" id="plans-title" data-zh="接下来想做的事。" data-en="What we want to do next.">接下来想做的事。</h2>
+          </div>
+          <p class="activity-plans__note reveal"><span data-zh="以下均为计划方向，" data-en="The following are planned directions,">以下均为计划方向，</span><br><span data-zh="不是已经举办的活动。" data-en="not activities that have taken place.">不是已经举办的活动。</span></p>
+        </div>
+        <div class="plan-list">
+          <div class="plan-row reveal">
+            <span class="plan-row__index">P / 01</span>
+            <h3 class="plan-row__title" data-zh="开放创作日" data-en="Open making day">开放创作日</h3>
+            <p class="plan-row__desc" data-zh="固定一段共同创作时间，成员带着自己的项目来，互相看进度、解决问题。" data-en="A regular shared making session where members bring their own projects, review progress and solve problems together.">固定一段共同创作时间，成员带着自己的项目来，互相看进度、解决问题。</p>
+            <span class="status-pill status-pill--plan" data-zh="计划" data-en="Planned">计划</span>
+          </div>
+          <div class="plan-row reveal">
+            <span class="plan-row__index">P / 02</span>
+            <h3 class="plan-row__title" data-zh="技能交换工作坊" data-en="Skill exchange workshop">技能交换工作坊</h3>
+            <p class="plan-row__desc" data-zh="由成员分享自己熟悉的工具或方法，主题可以来自动画、建筑、交互或制造。" data-en="Members share a tool or method they know, with topics drawn from animation, architecture, interaction or fabrication.">由成员分享自己熟悉的工具或方法，主题可以来自动画、建筑、交互或制造。</p>
+            <span class="status-pill status-pill--plan" data-zh="计划" data-en="Planned">计划</span>
+          </div>
+          <div class="plan-row reveal">
+            <span class="plan-row__index">P / 03</span>
+            <h3 class="plan-row__title" data-zh="阶段作品评审" data-en="Work-in-progress review">阶段作品评审</h3>
+            <p class="plan-row__desc" data-zh="对进行中的作品做开放讨论，重点在具体问题与下一步，而不是打分。" data-en="Open discussion around work in progress, focused on specific problems and next steps rather than scoring.">对进行中的作品做开放讨论，重点在具体问题与下一步，而不是打分。</p>
+            <span class="status-pill status-pill--plan" data-zh="探索" data-en="Exploring">探索</span>
+          </div>
+          <div class="plan-row reveal">
+            <span class="plan-row__index">P / 04</span>
+            <h3 class="plan-row__title" data-zh="学期创作展" data-en="Semester showcase">学期创作展</h3>
+            <p class="plan-row__desc" data-zh="在条件允许时，集中展示成员作品与制作过程，让创作被更多人看见。" data-en="When circumstances allow, present member work and process together so more people can see what was made.">在条件允许时，集中展示成员作品与制作过程，让创作被更多人看见。</p>
+            <span class="status-pill status-pill--plan" data-zh="规划" data-en="Planned">规划</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="join-cta" aria-labelledby="join-title-activities">
+      <div class="join-cta__bg" aria-hidden="true"></div>
+      <div class="join-cta__ring" aria-hidden="true"></div>
+      <div class="shell join-cta__content">
+        <p class="eyebrow reveal"><span class="eyebrow__dot"></span><span data-zh="下一次见面" data-en="Next time">下一次见面</span></p>
+        <h2 class="join-cta__title reveal" id="join-title-activities"><span data-zh="把时间留给" data-en="Make time for">把时间留给</span><br><span data-zh="真正想做的作品。" data-en="work that matters.">真正想做的作品。</span></h2>
+        <p class="join-cta__cn reveal" data-zh="活动安排会通过社团渠道发布。加入我们，第一时间知道下一次见面。" data-en="Session details will be shared through official club channels. Join us to hear about the next gathering.">活动安排会通过社团渠道发布。加入我们，第一时间知道下一次见面。</p>
+        <div class="join-cta__actions reveal">
+          <a class="btn btn--primary btn--large" href="join.html" data-zh="加入我们" data-en="JOIN V-LAB">加入我们</a>
+          <a class="btn btn--ghost btn--large" href="projects.html" data-zh="看看作品" data-en="See the work">看看作品</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html" aria-label="V-Lab 首页" data-zh-aria-label="V-Lab 首页" data-en-aria-label="V-Lab home">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none"><path d="M2.4 3.1 8 13.1 13.6 3.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.2" cy="3.2" r="1.25" fill="#38bdf8"/></svg>
+            </span>
+            <span class="brand__word"><span class="brand__name">V-LAB</span><span class="brand__sub" data-zh="虚拟创制社" data-en="Virtual Creation Club">虚拟创制社</span></span>
+          </a>
+          <p class="footer__tagline">CREATE BEYOND LIMITS.</p>
+          <p class="footer__desc" data-zh="V-Lab 虚拟创制社，一个以数字技术为基础、以创意实践为核心的校园科技创作社团。" data-en="V-Lab is a student technology and creative-practice club built around digital making.">V-Lab 虚拟创制社，一个以数字技术为基础、以创意实践为核心的校园科技创作社团。</p>
+        </div>
+        <div>
+          <h2 class="footer__heading" data-zh="探索" data-en="Explore">探索</h2>
+          <nav class="footer__links" aria-label="页脚导航" data-zh-aria-label="页脚导航" data-en-aria-label="Footer navigation">
+            <a href="index.html" data-zh="首页" data-en="Home">首页</a><a href="about.html" data-zh="关于我们" data-en="About">关于我们</a><a href="fields.html" data-zh="创作领域" data-en="Fields">创作领域</a>
+          </nav>
+        </div>
+        <div>
+          <h2 class="footer__heading" data-zh="参与" data-en="Take Part">参与</h2>
+          <nav class="footer__links" aria-label="参与链接" data-zh-aria-label="参与链接" data-en-aria-label="Participation links">
+            <a href="projects.html" data-zh="作品展示" data-en="Projects">作品展示</a><a href="activities.html" data-zh="社团活动" data-en="Activities">社团活动</a><a href="join.html" data-zh="加入我们" data-en="Join Us">加入我们</a>
+          </nav>
+        </div>
+        <div>
+          <h2 class="footer__heading" data-zh="联系" data-en="Contact">联系</h2>
+          <div class="footer__contact-list" data-footer-contacts></div>
+          <h2 class="footer__heading" style="margin-top: 1.8rem" data-zh="社交媒体" data-en="Social">社交媒体</h2>
+          <div class="footer__links" data-footer-socials></div>
+        </div>
+      </div>
+      <p class="footer__wordmark" aria-hidden="true">V-LAB</p>
+      <div class="footer__bottom">
+        <p>© <span data-current-year>2026</span> V-LAB · <span data-zh="虚拟创制社" data-en="Virtual Creation Club">虚拟创制社</span></p>
+        <p data-zh="保持好奇，持续创造。" data-en="Stay curious. Keep creating.">保持好奇，持续创造。</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
